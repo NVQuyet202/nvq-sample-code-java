@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: nvq-code
+  profiles:
+    active: "@spring.profiles.active@"
+

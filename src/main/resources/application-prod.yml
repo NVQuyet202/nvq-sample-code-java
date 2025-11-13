@@ -1,0 +1,14 @@
+server:
+  port: 8082
+spring:
+  config:
+    activate:
+      on-profile: prod
+open:
+  api:
+    title: API document
+    version: v1
+    description: Info API Service
+    serverUrl: http://localhost:${server.port}
+    serverName: server test
+

@@ -1,0 +1,24 @@
+server:
+  port: 8080
+spring:
+  config:
+    activate:
+      on-profile: dev
+  devtools:
+    add-properties: true
+  datasource:
+    url: ${POSTGRES_URL:jdbc:postgresql://localhost:5432/postgres}
+    username: ${POSTGRES_USER:postgres}
+    password: ${POSTGRES_PASSWORD:311202}
+  jpa:
+    show-sql: false
+    hibernate:
+      ddl-auto: none
+open:
+  api:
+    title: API document
+    version: v1
+    description: Info API Service
+    serverUrl: http://localhost:${server.port}
+    serverName: server test
+
